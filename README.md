@@ -18,6 +18,7 @@ npx prisma generate
 npx prisma migrate dev --name init
 ```
 
+
 Start the API and worker in separate terminals:
 
 ```bash
